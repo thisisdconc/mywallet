@@ -19,7 +19,7 @@ dependencies:
   flutter_secure_storage: ^9.2.2
   crypto: ^3.0.6
   fl_chart: ^0.69.2
-  intl: ^0.20.3
+  intl: any
   file_picker: ^8.1.4
   share_plus: ^10.1.2
   google_fonts: ^6.2.1
