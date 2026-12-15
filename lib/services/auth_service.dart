@@ -11,9 +11,7 @@ class AuthService {
   static const _pinHashKey = 'mywallet_pin_hash';
   static const _biometricKey = 'mywallet_biometric_enabled';
 
-  final FlutterSecureStorage _storage = const FlutterSecureStorage(
-    aOptions: AndroidOptions(encryptedSharedPreferences: true),
-  );
+  final FlutterSecureStorage _storage = const FlutterSecureStorage();
   final LocalAuthentication _localAuth = LocalAuthentication();
 
   String _hashPin(String pin) {
